@@ -5,7 +5,6 @@
  * featured projects, education details, achievements, and contact placeholders.
  */
 
-import dipuProfilePlaceholder from '../assets/images/dipu_profile_placeholder_1796093017697.jpg';
 import pharmacyMockupImg from '../assets/images/project_pharmacy_mockup_1796093017739.jpg';
 import clinicMockupImg from '../assets/images/project_clinic_mockup_1796093018049.jpg';
 import restaurantQrImg from '../assets/images/project_restaurant_qr_1796093017884.jpg';
@@ -68,10 +67,10 @@ export const PERSONAL_PROFILE = {
   degreeStatus: 'Currently Pursuing',
   company: 'Axioscript',
   companyRole: 'Co-Founder',
-  photoUrl: dipuProfilePlaceholder,
+  photoUrl: `${import.meta.env.BASE_URL}assets/aistudio/WhatsApp_Image_2026-12-01_at_22.09.10_f1b03f4e.jpeg`,
   photoAlt:
-    'Editorial studio visual placeholder representing Dipu Mazumdar at a physics and software workspace',
-  photoCaption: 'Professional Photo Placeholder · Replace photoUrl in src/data/portfolioData.ts',
+    "Portrait of Dipu Mazumdar, Physics Master's student at Bhattadev University and Co-Founder of Axioscript",
+  photoCaption: "Co-Founder of Axioscript · Master's Student in Physics",
   heroIntroduction:
     "Hi, I'm Dipu Mazumdar, a Master's student in Physics at Bhattadev University, passionate about technology, software development, and digital innovation. Alongside my academic journey, I co-founded Axioscript with a friend, where we build websites and software solutions for local businesses. Our projects include pharmacy ERP software, doctor clinic patient entry and booking systems, and QR-based digital menus for restaurants. I also have skills in web development, software development, data entry, and SEO management. I enjoy turning real-world problems into practical digital solutions and continuously developing my skills.",
   aboutNarrative: [
