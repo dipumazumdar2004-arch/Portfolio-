@@ -55,10 +55,10 @@ To also forward every contact submission directly to your email inbox via **Rese
 ## 7. How to Publish the Website Online
 
 ### Option A: GitHub Pages (Static Hosting)
-1. Push all project files (including `.github/workflows/deploy.yml`, `vite.config.ts`, and `package.json`) to your `main` branch on GitHub.
+1. Push all project files (including `.github/workflows/static.yml`, `vite.config.ts`, and `package.json`) to your `main` branch on GitHub.
 2. Open your repository on GitHub and go to **Settings → Pages**.
 3. Under **Build and deployment → Source**, select **GitHub Actions** (instead of "Deploy from a branch").
-4. Wait ~1 minute for the **Deploy Portfolio to GitHub Pages** workflow in the **Actions** tab to finish—it automatically runs `npm run build` and publishes `dist/` to `https://dipumazumdar2004-arch.github.io/Portfolio-/`.
+4. Wait ~1 minute for the **Deploy static content to Pages** workflow in the **Actions** tab to finish—it automatically runs `npm install`, `npm run build`, and publishes `./dist` to `https://dipumazumdar2004-arch.github.io/Portfolio-/`.
 5. *(Optional)* To receive contact form submissions without opening an email client on GitHub Pages, create a free Formspree form and paste its URL into `CONTACT_INFO.formspreeEndpoint` in `src/data/portfolioData.ts`.
 
 ### Option B: Full-Stack Node.js Hosting (Cloud Run, Render, Railway)

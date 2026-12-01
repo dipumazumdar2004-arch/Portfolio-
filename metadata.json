@@ -2,5 +2,7 @@
   "name": "Dipu Mazumdar — Portfolio & Axioscript",
   "description": "Personal portfolio of Dipu Mazumdar, Master's student in Physics at Bhattadev University, software developer, and Co-Founder of Axioscript.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
