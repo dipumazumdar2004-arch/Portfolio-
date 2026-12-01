@@ -43,21 +43,74 @@ export default function Contact({ prefilledSubject = '' }: ContactProps) {
     }
   };
 
+  const buildMailtoHref = () => {
+    const mailSubject = encodeURIComponent(subject || 'Portfolio Inquiry');
+    const mailBody = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\n\n${message}`
+    );
+    return `mailto:${CONTACT_INFO.email}?subject=${mailSubject}&body=${mailBody}`;
+  };
+
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setStatus('submitting');
     setFeedback('');
 
+    const trimmedName = name.trim();
+    const trimmedEmail = email.trim();
+    const trimmedSubject = subject.trim();
+    const trimmedMessage = message.trim();
+
+    if (trimmedName.length < 2) {
+      setStatus('error');
+      setFeedback('Please enter your full name (at least 2 characters).');
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(trimmedEmail)) {
+      setStatus('error');
+      setFeedback('Please provide a valid email address.');
+      return;
+    }
+    if (trimmedSubject.length < 2) {
+      setStatus('error');
+      setFeedback('Please include a short subject for your inquiry.');
+      return;
+    }
+    if (trimmedMessage.length < 10) {
+      setStatus('error');
+      setFeedback('Please write a message of at least 10 characters.');
+      return;
+    }
+
     try {
-      const response = await fetch('/api/contact', {
+      const targetEndpoint = CONTACT_INFO.formspreeEndpoint.trim() || '/api/contact';
+      const response = await fetch(targetEndpoint, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, subject, message }),
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: trimmedName,
+          email: trimmedEmail,
+          subject: trimmedSubject,
+          message: trimmedMessage,
+        }),
       });
 
-      const data = await response.json();
+      if (response.status === 404 || response.status === 405) {
+        // Static host (e.g., GitHub Pages) without backend: open pre-filled email draft
+        window.location.href = buildMailtoHref();
+        setStatus('success');
+        setFeedback(
+          `Opening your email app addressed to ${CONTACT_INFO.email}. You can also email directly anytime.`
+        );
+        return;
+      }
 
-      if (!response.ok || !data.ok) {
+      const data = await response.json().catch(() => ({}));
+
+      if (!response.ok || (data.ok === false)) {
         setStatus('error');
         setFeedback(data.error || 'Could not send message. Please check your details.');
         return;
@@ -72,8 +125,11 @@ export default function Contact({ prefilledSubject = '' }: ContactProps) {
       setSubject('');
       setMessage('');
     } catch {
-      setStatus('error');
-      setFeedback('Network error while submitting your inquiry. Please try again.');
+      window.location.href = buildMailtoHref();
+      setStatus('success');
+      setFeedback(
+        `Opening your email app addressed to ${CONTACT_INFO.email}.`
+      );
     }
   };
 

@@ -5,6 +5,11 @@
  * featured projects, education details, achievements, and contact placeholders.
  */
 
+import dipuProfilePlaceholder from '../assets/images/dipu_profile_placeholder_1796093017697.jpg';
+import pharmacyMockupImg from '../assets/images/project_pharmacy_mockup_1796093017739.jpg';
+import clinicMockupImg from '../assets/images/project_clinic_mockup_1796093018049.jpg';
+import restaurantQrImg from '../assets/images/project_restaurant_qr_1796093017884.jpg';
+
 export interface SkillCategory {
   id: string;
   index: string;
@@ -63,7 +68,7 @@ export const PERSONAL_PROFILE = {
   degreeStatus: 'Currently Pursuing',
   company: 'Axioscript',
   companyRole: 'Co-Founder',
-  photoUrl: '/src/assets/images/dipu_profile_placeholder_1796093017697.jpg',
+  photoUrl: dipuProfilePlaceholder,
   photoAlt:
     'Editorial studio visual placeholder representing Dipu Mazumdar at a physics and software workspace',
   photoCaption: 'Professional Photo Placeholder · Replace photoUrl in src/data/portfolioData.ts',
@@ -135,7 +140,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 export const AXIOSCRIPT_DATA = {
   sectionTitle: 'Building Digital Solutions with Axioscript',
   companyName: 'Axioscript',
-  logoUrl: '/axioscript-logo.svg',
+  logoUrl: `${import.meta.env.BASE_URL}axioscript-logo.svg`,
   websiteUrl: 'https://axioscript.ai.studio/',
   description:
     'Axioscript is a technology initiative co-founded by Dipu Mazumdar and a friend, focused on building websites and software solutions that help local businesses simplify their operations and establish a digital presence. We develop practical digital tools tailored to business needs, including business management software, booking systems, and digital restaurant menus.',
@@ -211,7 +216,7 @@ export const FEATURED_PROJECTS: PortfolioProject[] = [
       'A software solution developed for a pharmacy to help digitalize and organize its business operations.',
     fullDescription:
       'A software solution developed for a pharmacy to help digitalize and organize its business operations. The project aims to simplify pharmacy management and improve the efficiency of daily workflows.',
-    image: '/src/assets/images/project_pharmacy_mockup_1796093017739.jpg',
+    image: pharmacyMockupImg,
     imageAlt: 'Pharmacy Management ERP Software visual mockup placeholder',
     imageCaption: 'Project Screenshot Placeholder · Replace with actual pharmacy software capture',
     technologiesNote: 'Technologies Used Placeholder — Specify stack in portfolioData.ts',
@@ -243,7 +248,7 @@ export const FEATURED_PROJECTS: PortfolioProject[] = [
       'A digital system developed for a doctor’s clinic to organize patient entries and appointment bookings.',
     fullDescription:
       'A digital system developed for a doctor’s clinic to organize patient entries and appointment bookings. The project aims to simplify patient registration and make clinic appointment management more organized.',
-    image: '/src/assets/images/project_clinic_mockup_1796093018049.jpg',
+    image: clinicMockupImg,
     imageAlt: 'Clinic Patient Entry and Booking System visual mockup placeholder',
     imageCaption: 'Project Screenshot Placeholder · Replace with actual clinic system capture',
     technologiesNote: 'Technologies Used Placeholder — Specify stack in portfolioData.ts',
@@ -268,7 +273,7 @@ export const FEATURED_PROJECTS: PortfolioProject[] = [
       'A digital menu solution developed for a restaurant that allows customers to access the menu through a QR code.',
     fullDescription:
       'A digital menu solution developed for a restaurant that allows customers to access the menu through a QR code. It provides a convenient digital alternative to traditional printed menus.',
-    image: '/src/assets/images/project_restaurant_qr_1796093017884.jpg',
+    image: restaurantQrImg,
     imageAlt: 'QR Digital Restaurant Menu visual mockup placeholder',
     imageCaption: 'Project Screenshot Placeholder · Replace with actual restaurant menu capture',
     technologiesNote: 'Technologies Used Placeholder — Specify stack in portfolioData.ts',
@@ -385,4 +390,7 @@ export const CONTACT_INFO = {
     'https://www.linkedin.com/in/dipu-mazumdar-5bb40b37b?utm_source=share_via&utm_content=profile&utm_medium=member_android',
   githubPlaceholder: 'https://github.com/your-username',
   axioscriptWebsite: 'https://axioscript.ai.studio/',
+  // Optional: Add a Formspree endpoint (e.g. 'https://formspree.io/f/your_id')
+  // to receive form submissions directly when hosted statically on GitHub Pages.
+  formspreeEndpoint: '',
 };
