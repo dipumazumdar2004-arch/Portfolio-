@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="topOrbGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="25%" stop-color="#bae6fd" />
+      <stop offset="60%" stop-color="#2563eb" />
+      <stop offset="90%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </radialGradient>
+    <linearGradient id="spireLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="35%" stop-color="#f1f5f9" />
+      <stop offset="80%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+    <linearGradient id="spireRightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1" />
+      <stop offset="50%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="wingLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="50%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="wingRightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </radialGradient>
+    <linearGradient id="gearGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <filter id="logoShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.3" />
+    </filter>
+  </defs>
+  <style>
+    @keyframes spinGear {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinInner {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes orbPulse {
+      0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.4));
+      }
+      50% {
+        transform: scale(1.1);
+        filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.95));
+      }
+    }
+    @keyframes codeGlow {
+      0%, 100% { fill: #38bdf8; filter: drop-shadow(0 0 2px #0284c7); }
+      50% { fill: #ffffff; filter: drop-shadow(0 0 8px #38bdf8); }
+    }
+    .animated-gear {
+      transform-origin: 200px 225px;
+      animation: spinGear 28s linear infinite;
+    }
+    .animated-inner-ring {
+      transform-origin: 200px 225px;
+      animation: spinInner 18s linear infinite;
+    }
+    .animated-orb {
+      transform-origin: 200px 52px;
+      animation: orbPulse 4s ease-in-out infinite;
+    }
+    .animated-code {
+      animation: codeGlow 3s ease-in-out infinite;
+    }
+  </style>
+  <g filter="url(#logoShadow)">
+    <g class="animated-orb">
+      <circle cx="200" cy="52" r="22" fill="url(#topOrbGrad)" stroke="#0f172a" stroke-width="2.5" />
+      <circle cx="192" cy="45" r="6" fill="#ffffff" opacity="0.8" />
+    </g>
+    <polygon points="200,82 135,210 200,210" fill="url(#spireLeftGrad)" stroke="#475569" stroke-width="2.5" stroke-linejoin="round" />
+    <polygon points="200,82 200,210 265,210" fill="url(#spireRightGrad)" stroke="#334155" stroke-width="2.5" stroke-linejoin="round" />
+    <line x1="200" y1="82" x2="200" y2="210" stroke="#1e293b" stroke-width="2.5" />
+    <polygon points="120,230 160,190 200,230 160,270" fill="url(#wingLeftGrad)" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" />
+    <polygon points="120,230 160,270 142,288 98,244" fill="#1e293b" stroke="#0f172a" stroke-width="1.5" />
+    <polygon points="280,230 240,190 200,230 240,270" fill="url(#wingRightGrad)" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" />
+    <polygon points="280,230 240,270 258,288 302,244" fill="#334155" stroke="#1e293b" stroke-width="1.5" />
+    <polygon points="135,245 200,325 265,245 240,245 200,295 160,245" fill="#f8fafc" stroke="#64748b" stroke-width="2" />
+    <polygon points="160,255 200,308 240,255 225,255 200,290 175,255" fill="#38bdf8" opacity="0.85" />
+    <g class="animated-gear">
+      <g fill="url(#gearGrad)" stroke="#3b82f6" stroke-width="1.5">
+        <rect x="193" y="180" width="14" height="12" rx="3" />
+        <rect x="193" y="258" width="14" height="12" rx="3" />
+        <rect x="155" y="218" width="12" height="14" rx="3" />
+        <rect x="233" y="218" width="12" height="14" rx="3" />
+        <rect x="193" y="180" width="14" height="12" rx="3" transform="rotate(45, 200, 225)" />
+        <rect x="193" y="180" width="14" height="12" rx="3" transform="rotate(135, 200, 225)" />
+        <rect x="193" y="180" width="14" height="12" rx="3" transform="rotate(225, 200, 225)" />
+        <rect x="193" y="180" width="14" height="12" rx="3" transform="rotate(315, 200, 225)" />
+      </g>
+      <circle cx="200" cy="225" r="34" fill="url(#gearGrad)" stroke="#ffffff" stroke-width="2.5" />
+      <circle cx="200" cy="225" r="28" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2" />
+    </g>
+    <g class="animated-inner-ring">
+      <circle cx="200" cy="225" r="23" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="8 4" />
+    </g>
+    <g transform="translate(200, 225)">
+      <circle cx="0" cy="0" r="21" fill="url(#coreGlow)" stroke="#ffffff" stroke-width="2" />
+      <text class="animated-code" x="0" y="6" font-family="'Courier New', Courier, monospace" font-weight="900" font-size="18" text-anchor="middle">
+        &lt;/&gt;
+      </text>
+    </g>
+  </g>
+</svg>
