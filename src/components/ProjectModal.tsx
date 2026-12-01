@@ -38,7 +38,7 @@ export default function ProjectModal({ project, onClose, onInquire }: ProjectMod
       onClick={onClose}
     >
       <div
-        className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-slate-700/80 bg-[#060D1C] p-6 shadow-2xl sm:p-8"
+        className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-zinc-800 bg-[#09090C] p-6 shadow-2xl sm:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Top bar */}
@@ -67,7 +67,7 @@ export default function ProjectModal({ project, onClose, onInquire }: ProjectMod
         </div>
 
         {/* Visual Showcase */}
-        <div className="mt-6 overflow-hidden rounded-xl border border-slate-800 bg-slate-950">
+        <div className="mt-6 overflow-hidden rounded-xl border border-zinc-800 bg-black">
           {!imgError ? (
             <img
               src={project.image}
@@ -77,7 +77,7 @@ export default function ProjectModal({ project, onClose, onInquire }: ProjectMod
               className="aspect-[16/9] w-full object-cover"
             />
           ) : (
-            <div className="flex aspect-[16/9] w-full flex-col items-center justify-center bg-gradient-to-br from-slate-900 to-slate-950 p-6 text-center">
+            <div className="flex aspect-[16/9] w-full flex-col items-center justify-center bg-gradient-to-br from-zinc-900 to-black p-6 text-center">
               <Layers className="h-10 w-10 text-sky-400" aria-hidden="true" />
               <p className="mt-3 font-display text-base font-semibold text-slate-200">
                 {project.title}
@@ -103,7 +103,7 @@ export default function ProjectModal({ project, onClose, onInquire }: ProjectMod
 
           {/* Confirmed Features + QR Visual if applicable */}
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-            <div className="rounded-xl border border-slate-800/90 bg-slate-900/60 p-5">
+            <div className="rounded-xl border border-zinc-800/90 bg-black/70 p-5">
               <h4 className="font-display text-sm font-semibold text-emerald-400">
                 Confirmed Project Scope
               </h4>
@@ -121,7 +121,7 @@ export default function ProjectModal({ project, onClose, onInquire }: ProjectMod
             </div>
 
             {project.hasQrPreview ? (
-              <div className="flex flex-col items-start justify-between rounded-xl border border-slate-800/90 bg-slate-900/60 p-5">
+              <div className="flex flex-col items-start justify-between rounded-xl border border-zinc-800/90 bg-black/70 p-5">
                 <div>
                   <h4 className="font-display text-sm font-semibold text-sky-400">
                     QR Access Preview
@@ -135,7 +135,7 @@ export default function ProjectModal({ project, onClose, onInquire }: ProjectMod
                 </div>
               </div>
             ) : (
-              <div className="rounded-xl border border-dashed border-slate-700/80 bg-slate-950/50 p-5">
+              <div className="rounded-xl border border-dashed border-zinc-700/80 bg-black/60 p-5">
                 <h4 className="font-display text-sm font-semibold text-slate-200">
                   Configurable / Editable Modules
                 </h4>
@@ -154,7 +154,7 @@ export default function ProjectModal({ project, onClose, onInquire }: ProjectMod
           </div>
 
           {/* Technologies Placeholder */}
-          <div className="rounded-xl border border-slate-800/80 bg-slate-900/45 p-5">
+          <div className="rounded-xl border border-zinc-800/80 bg-black/60 p-5">
             <h4 className="font-display text-sm font-semibold text-slate-200">
               Technologies Used
             </h4>

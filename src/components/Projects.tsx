@@ -26,7 +26,7 @@ export default function Projects({ onSelectProjectInquiry }: ProjectsProps) {
       : FEATURED_PROJECTS.filter((project) => project.category === activeCategory);
 
   return (
-    <section id="projects" className="border-b border-slate-800/80 bg-[#060C1A] py-20 sm:py-24">
+    <section id="projects" className="border-b border-zinc-800/80 bg-[#050507] py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
@@ -46,7 +46,7 @@ export default function Projects({ onSelectProjectInquiry }: ProjectsProps) {
           <div
             role="tablist"
             aria-label="Filter projects by category"
-            className="flex flex-wrap items-center gap-1.5 rounded-xl border border-slate-800 bg-slate-950/80 p-1.5"
+            className="flex flex-wrap items-center gap-1.5 rounded-xl border border-zinc-800 bg-black p-1.5"
           >
             {CATEGORIES.map((category) => {
               const isActive = activeCategory === category;
@@ -68,7 +68,7 @@ export default function Projects({ onSelectProjectInquiry }: ProjectsProps) {
                   className={`min-h-[38px] rounded-lg px-3.5 py-1.5 text-xs font-medium transition-colors duration-150 whitespace-nowrap shrink-0 ${
                     isActive
                       ? 'bg-blue-600 text-white font-semibold'
-                      : 'text-slate-300 hover:bg-slate-900 hover:text-slate-100'
+                      : 'text-slate-300 hover:bg-zinc-900 hover:text-slate-100'
                   }`}
                 >
                   {shortLabel}
@@ -85,11 +85,11 @@ export default function Projects({ onSelectProjectInquiry }: ProjectsProps) {
             return (
               <article
                 key={project.id}
-                className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-800/90 bg-slate-900/70 transition-colors duration-150 hover:border-blue-500/50"
+                className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-zinc-800/90 bg-[#0A0A0E] transition-colors duration-150 hover:border-blue-500/50"
               >
                 <div>
                   {/* Mockup / Screenshot Preview */}
-                  <div className="relative aspect-[4/3] overflow-hidden border-b border-slate-800/80 bg-slate-950">
+                  <div className="relative aspect-[4/3] overflow-hidden border-b border-zinc-800/80 bg-black">
                     {!hasFailed ? (
                       <img
                         src={project.image}
@@ -101,7 +101,7 @@ export default function Projects({ onSelectProjectInquiry }: ProjectsProps) {
                         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                       />
                     ) : (
-                      <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-slate-900 to-slate-950 p-6 text-center">
+                      <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-zinc-900 to-black p-6 text-center">
                         <Layers className="h-8 w-8 text-sky-400" aria-hidden="true" />
                         <p className="mt-3 text-sm font-semibold text-slate-200">
                           {project.title}
@@ -166,11 +166,11 @@ export default function Projects({ onSelectProjectInquiry }: ProjectsProps) {
                 </div>
 
                 {/* Card Action */}
-                <div className="border-t border-slate-800/80 px-6 py-4">
+                <div className="border-t border-zinc-800/80 px-6 py-4">
                   <button
                     type="button"
                     onClick={() => setSelectedProject(project)}
-                    className="inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-lg border border-slate-700 bg-slate-950/75 px-4 py-2 text-sm font-medium text-slate-100 transition-colors duration-150 hover:border-blue-500/60 hover:text-sky-300"
+                    className="inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-lg border border-zinc-700 bg-black px-4 py-2 text-sm font-medium text-slate-100 transition-colors duration-150 hover:border-blue-500/60 hover:text-sky-300"
                   >
                     <span>View Details</span>
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

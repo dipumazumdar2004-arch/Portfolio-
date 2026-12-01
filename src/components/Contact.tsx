@@ -187,7 +187,7 @@ export default function Contact({ prefilledSubject = '' }: ContactProps) {
   ];
 
   return (
-    <section id="contact" className="bg-[#020617] py-20 sm:py-24">
+    <section id="contact" className="bg-black py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
           {/* Left Column: CTA & Contact Channels */}
@@ -207,10 +207,10 @@ export default function Contact({ prefilledSubject = '' }: ContactProps) {
               {contactItems.map((item) => (
                 <div
                   key={item.key}
-                  className="flex items-center justify-between gap-3 rounded-xl border border-slate-800/80 bg-slate-900/60 px-4 py-3.5"
+                  className="flex items-center justify-between gap-3 rounded-xl border border-zinc-800/80 bg-[#09090C] px-4 py-3.5"
                 >
                   <div className="flex min-w-0 items-center gap-3">
-                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-800 bg-slate-950">
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-zinc-800 bg-black">
                       {item.icon}
                     </div>
                     <div className="min-w-0">
@@ -259,7 +259,7 @@ export default function Contact({ prefilledSubject = '' }: ContactProps) {
             <form
               onSubmit={handleSubmit}
               noValidate
-              className="rounded-2xl border border-slate-800/90 bg-slate-900/65 p-6 sm:p-8"
+              className="rounded-2xl border border-zinc-800/90 bg-[#09090C] p-6 sm:p-8"
             >
               <h3 className="font-display text-xl font-semibold text-slate-100">
                 Send a Direct Message
@@ -284,7 +284,7 @@ export default function Contact({ prefilledSubject = '' }: ContactProps) {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your full name"
-                    className="mt-2 w-full rounded-lg border border-slate-700/90 bg-slate-950/80 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-blue-500 focus:outline-none"
+                    className="mt-2 w-full rounded-lg border border-zinc-700/90 bg-black px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-blue-500 focus:outline-none"
                   />
                 </div>
 
@@ -301,7 +301,7 @@ export default function Contact({ prefilledSubject = '' }: ContactProps) {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="mt-2 w-full rounded-lg border border-slate-700/90 bg-slate-950/80 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-blue-500 focus:outline-none"
+                    className="mt-2 w-full rounded-lg border border-zinc-700/90 bg-black px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-blue-500 focus:outline-none"
                   />
                 </div>
               </div>
@@ -320,7 +320,7 @@ export default function Contact({ prefilledSubject = '' }: ContactProps) {
                   value={subject}
                   onChange={(e) => setSubject(e.target.value)}
                   placeholder="Project inquiry, collaboration, or opportunity"
-                  className="mt-2 w-full rounded-lg border border-slate-700/90 bg-slate-950/80 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-blue-500 focus:outline-none"
+                  className="mt-2 w-full rounded-lg border border-zinc-700/90 bg-black px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-blue-500 focus:outline-none"
                 />
               </div>
 
@@ -338,7 +338,7 @@ export default function Contact({ prefilledSubject = '' }: ContactProps) {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="Share details about your business goal, project idea, or role..."
-                  className="mt-2 w-full resize-y rounded-lg border border-slate-700/90 bg-slate-950/80 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-blue-500 focus:outline-none"
+                  className="mt-2 w-full resize-y rounded-lg border border-zinc-700/90 bg-black px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-blue-500 focus:outline-none"
                 />
               </div>
 

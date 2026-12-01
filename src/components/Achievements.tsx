@@ -3,7 +3,7 @@ import { ACHIEVEMENTS_PLACEHOLDERS } from '../data/portfolioData';
 
 export default function Achievements() {
   return (
-    <section id="achievements" className="border-b border-slate-800/80 bg-[#060C1A] py-20 sm:py-24">
+    <section id="achievements" className="border-b border-zinc-800/80 bg-[#050507] py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <p className="font-mono text-xs font-medium text-sky-400 tabular-nums">
@@ -22,7 +22,7 @@ export default function Achievements() {
           {ACHIEVEMENTS_PLACEHOLDERS.map((item) => (
             <article
               key={item.id}
-              className="flex flex-col justify-between rounded-2xl border border-dashed border-slate-700/80 bg-slate-900/55 p-6"
+              className="flex flex-col justify-between rounded-2xl border border-dashed border-zinc-700/80 bg-[#0A0A0E] p-6"
             >
               <div>
                 <div className="flex items-center justify-between gap-3">

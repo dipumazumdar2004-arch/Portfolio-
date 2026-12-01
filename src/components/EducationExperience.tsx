@@ -3,7 +3,7 @@ import { EDUCATION_DATA, ENTREPRENEURSHIP_DATA } from '../data/portfolioData';
 
 export default function EducationExperience() {
   return (
-    <section id="experience" className="border-b border-slate-800/80 bg-[#020617] py-20 sm:py-24">
+    <section id="experience" className="border-b border-zinc-800/80 bg-black py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
           {/* Education Column */}
@@ -15,9 +15,9 @@ export default function EducationExperience() {
               Academic Foundation
             </h2>
 
-            <div className="mt-8 rounded-2xl border border-slate-800/90 bg-slate-900/65 p-6 sm:p-7">
+            <div className="mt-8 rounded-2xl border border-zinc-800/90 bg-[#09090C] p-6 sm:p-7">
               <div className="flex items-start gap-4">
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-slate-800 bg-slate-950/80 text-sky-400">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-zinc-800 bg-black text-sky-400">
                   <GraduationCap className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <div>
@@ -60,9 +60,9 @@ export default function EducationExperience() {
               {ENTREPRENEURSHIP_DATA.sectionTitle}
             </h2>
 
-            <div className="mt-8 rounded-2xl border border-slate-800/90 bg-slate-900/65 p-6 sm:p-8">
+            <div className="mt-8 rounded-2xl border border-zinc-800/90 bg-[#09090C] p-6 sm:p-8">
               <div className="flex items-start gap-4">
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-slate-800 bg-slate-950/80 text-emerald-400">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-zinc-800 bg-black text-emerald-400">
                   <Rocket className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <div>
@@ -76,7 +76,7 @@ export default function EducationExperience() {
               </div>
 
               {/* Three Real Project Examples */}
-              <div className="mt-6 border-t border-slate-800/80 pt-6">
+              <div className="mt-6 border-t border-zinc-800/80 pt-6">
                 <h4 className="text-xs font-medium text-slate-400">
                   Selected Axioscript Work Examples
                 </h4>
@@ -84,7 +84,7 @@ export default function EducationExperience() {
                   {ENTREPRENEURSHIP_DATA.projectExamples.map((example) => (
                     <div
                       key={example.title}
-                      className="rounded-xl border border-slate-800/80 bg-slate-950/65 p-4"
+                      className="rounded-xl border border-zinc-800/80 bg-black/75 p-4"
                     >
                       <p className="font-display text-sm font-semibold text-slate-100">
                         {example.title}

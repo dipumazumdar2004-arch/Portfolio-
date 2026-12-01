@@ -22,7 +22,7 @@ export default function Axioscript() {
   return (
     <section
       id="axioscript"
-      className="relative overflow-hidden border-b border-slate-800/80 bg-[#020617] py-20 sm:py-24"
+      className="relative overflow-hidden border-b border-zinc-800/80 bg-black py-20 sm:py-24"
     >
       <div
         aria-hidden="true"
@@ -34,7 +34,7 @@ export default function Axioscript() {
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <div className="flex items-center gap-4">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-slate-800 bg-slate-900/90 p-2">
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-zinc-800 bg-[#0A0A0E] p-2">
                 <img
                   src={AXIOSCRIPT_DATA.logoUrl}
                   alt="Axioscript Logo"
@@ -73,7 +73,7 @@ export default function Axioscript() {
               href={AXIOSCRIPT_DATA.websiteUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-slate-700 bg-slate-900/80 px-4 py-2 text-sm font-medium text-sky-300 transition-colors duration-150 hover:border-blue-500/60 hover:text-white whitespace-nowrap shrink-0"
+              className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-zinc-700 bg-[#0A0A0E] px-4 py-2 text-sm font-medium text-sky-300 transition-colors duration-150 hover:border-blue-500/60 hover:text-white whitespace-nowrap shrink-0"
             >
               <span>Visit axioscript.ai.studio</span>
               <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -86,11 +86,11 @@ export default function Axioscript() {
           {AXIOSCRIPT_DATA.services.map((service) => (
             <article
               key={service.index}
-              className="flex flex-col justify-between rounded-2xl border border-slate-800/80 bg-slate-900/65 p-6 transition-colors duration-150 hover:border-blue-500/45"
+              className="flex flex-col justify-between rounded-2xl border border-zinc-800/80 bg-[#09090C] p-6 transition-colors duration-150 hover:border-blue-500/45"
             >
               <div>
                 <div className="flex items-center justify-between gap-4">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-slate-800 bg-slate-950/80 text-sky-400">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-zinc-800 bg-black text-sky-400">
                     {SERVICE_ICONS[service.index]}
                   </div>
                   <span className="font-mono text-xs text-slate-500 tabular-nums">
@@ -106,7 +106,7 @@ export default function Axioscript() {
                 </p>
               </div>
 
-              <ul className="mt-6 space-y-2 border-t border-slate-800/80 pt-4 text-sm text-slate-200">
+              <ul className="mt-6 space-y-2 border-t border-zinc-800/80 pt-4 text-sm text-slate-200">
                 {service.points.map((point) => (
                   <li key={point} className="flex items-start gap-2.5">
                     <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-blue-400" />
@@ -118,7 +118,7 @@ export default function Axioscript() {
           ))}
 
           {/* Official Axioscript Website Card */}
-          <div className="flex flex-col justify-between rounded-2xl border border-blue-500/30 bg-gradient-to-br from-slate-900/90 via-slate-900/70 to-blue-950/30 p-6">
+          <div className="flex flex-col justify-between rounded-2xl border border-blue-500/30 bg-gradient-to-br from-[#0A0A0E] via-[#09090C] to-blue-950/20 p-6">
             <div>
               <div className="flex items-center gap-3">
                 <img

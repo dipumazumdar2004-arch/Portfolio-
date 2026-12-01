@@ -8,7 +8,7 @@ export default function Hero() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-slate-800/80 bg-[#020617] scientific-grid"
+      className="relative overflow-hidden border-b border-zinc-800/80 bg-black scientific-grid"
     >
       {/* Axioscript-aligned subtle blue & emerald atmospheric lighting */}
       <div
@@ -53,7 +53,7 @@ export default function Hero() {
 
               <a
                 href="#contact"
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-slate-700 bg-slate-900/80 px-5 py-3 text-sm font-medium text-slate-100 transition-colors duration-150 hover:border-sky-400/60 hover:text-sky-300 whitespace-nowrap shrink-0"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-zinc-700 bg-zinc-950/90 px-5 py-3 text-sm font-medium text-slate-100 transition-colors duration-150 hover:border-sky-400/60 hover:text-sky-300 whitespace-nowrap shrink-0"
               >
                 <span>Contact Me</span>
               </a>
@@ -62,7 +62,7 @@ export default function Hero() {
                 href={AXIOSCRIPT_DATA.websiteUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-slate-800 bg-slate-950/80 px-5 py-3 text-sm font-medium text-slate-200 transition-colors duration-150 hover:border-emerald-400/60 hover:text-emerald-300 whitespace-nowrap shrink-0"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-zinc-800 bg-black/90 px-5 py-3 text-sm font-medium text-slate-200 transition-colors duration-150 hover:border-emerald-400/60 hover:text-emerald-300 whitespace-nowrap shrink-0"
               >
                 <span>Visit Axioscript</span>
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -72,7 +72,7 @@ export default function Hero() {
 
           {/* Right Column: Portrait Placeholder Card matching column height */}
           <div className="lg:col-span-5">
-            <div className="relative h-full min-h-[340px] overflow-hidden rounded-2xl border border-slate-800/90 bg-slate-900/80 sm:min-h-[420px]">
+            <div className="relative h-full min-h-[340px] overflow-hidden rounded-2xl border border-zinc-800/90 bg-zinc-950 sm:min-h-[420px]">
               {!imgError ? (
                 <img
                   src={PERSONAL_PROFILE.photoUrl}
@@ -82,8 +82,8 @@ export default function Hero() {
                   className="h-full w-full object-cover object-center"
                 />
               ) : (
-                <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-slate-900 via-[#071126] to-slate-950 p-8 text-center">
-                  <div className="flex h-20 w-20 items-center justify-center rounded-2xl border border-slate-700/80 bg-slate-900/90 text-sky-400">
+                <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-zinc-900 via-zinc-950 to-black p-8 text-center">
+                  <div className="flex h-20 w-20 items-center justify-center rounded-2xl border border-zinc-700/80 bg-black text-sky-400">
                     <User className="h-9 w-9" aria-hidden="true" />
                   </div>
                   <p className="mt-4 font-display text-lg font-semibold text-slate-100">
@@ -95,7 +95,7 @@ export default function Hero() {
                 </div>
               )}
 
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#020617]/95 via-[#020617]/70 to-transparent p-5 pt-16">
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/75 to-transparent p-5 pt-16">
                 <p className="text-xs font-medium text-slate-200">
                   {PERSONAL_PROFILE.name} <span aria-hidden="true" className="mx-1 text-slate-500">·</span> {PERSONAL_PROFILE.university}
                 </p>
@@ -108,7 +108,7 @@ export default function Hero() {
         </div>
 
         {/* Full-Width 3-Column Identity Strip below Hero Split */}
-        <div className="mt-12 grid grid-cols-1 divide-y divide-slate-800/80 rounded-2xl border border-slate-800/80 surface-glass sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+        <div className="mt-12 grid grid-cols-1 divide-y divide-zinc-800/80 rounded-2xl border border-zinc-800/80 surface-glass sm:grid-cols-3 sm:divide-x sm:divide-y-0">
           <div className="px-6 py-5">
             <p className="text-xs font-medium text-slate-400">Academic Background</p>
             <p className="mt-1.5 font-display text-base font-semibold text-slate-100">

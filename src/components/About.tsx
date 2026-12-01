@@ -3,7 +3,7 @@ import { PERSONAL_PROFILE } from '../data/portfolioData';
 
 export default function About() {
   return (
-    <section id="about" className="border-b border-slate-800/80 bg-[#020617] py-20 sm:py-24">
+    <section id="about" className="border-b border-zinc-800/80 bg-black py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Left Narrative */}
@@ -24,9 +24,9 @@ export default function About() {
 
           {/* Right Interests */}
           <div className="lg:col-span-5">
-            <div className="rounded-2xl border border-slate-800/80 bg-slate-900/65 p-6 sm:p-8">
+            <div className="rounded-2xl border border-zinc-800/80 bg-[#09090C] p-6 sm:p-8">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-slate-800 bg-slate-950/80 text-emerald-400">
+                <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-zinc-800 bg-black text-emerald-400">
                   <Compass className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <div>
@@ -39,7 +39,7 @@ export default function About() {
                 </div>
               </div>
 
-              <ul className="mt-6 divide-y divide-slate-800/80">
+              <ul className="mt-6 divide-y divide-zinc-800/80">
                 {PERSONAL_PROFILE.interests.map((interest, idx) => (
                   <li
                     key={interest}

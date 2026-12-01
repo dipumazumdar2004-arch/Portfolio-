@@ -14,7 +14,7 @@ export default function QrCodePreview({ size = 96 }: { size?: number }) {
   ];
 
   return (
-    <div className="inline-flex flex-col items-center rounded-xl border border-slate-700/80 bg-slate-950 p-2.5">
+    <div className="inline-flex flex-col items-center rounded-xl border border-zinc-700/80 bg-black p-2.5">
       <svg
         width={size}
         height={size}
@@ -23,7 +23,7 @@ export default function QrCodePreview({ size = 96 }: { size?: number }) {
         aria-label="Illustrative QR code visual for restaurant digital menu"
         className="text-sky-400"
       >
-        <rect width="22" height="22" rx="1.5" fill="#0B1220" />
+        <rect width="22" height="22" rx="1.5" fill="#050507" />
         {/* Top-left finder */}
         <rect x="1" y="1" width="6" height="6" rx="0.8" fill="none" stroke="currentColor" strokeWidth="1.2" />
         <rect x="2.8" y="2.8" width="2.4" height="2.4" rx="0.3" fill="currentColor" />

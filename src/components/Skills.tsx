@@ -18,7 +18,7 @@ const CATEGORY_ICONS: Record<string, ReactNode> = {
 
 export default function Skills() {
   return (
-    <section id="skills" className="border-b border-slate-800/80 bg-[#060C1A] py-20 sm:py-24">
+    <section id="skills" className="border-b border-zinc-800/80 bg-[#050507] py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <p className="font-mono text-xs font-medium text-sky-400 tabular-nums">
@@ -36,11 +36,11 @@ export default function Skills() {
           {SKILL_CATEGORIES.map((category) => (
             <article
               key={category.id}
-              className="flex flex-col justify-between rounded-2xl border border-slate-800/80 bg-slate-900/70 p-6 transition-colors duration-150 hover:border-blue-500/50"
+              className="flex flex-col justify-between rounded-2xl border border-zinc-800/80 bg-[#0A0A0E] p-6 transition-colors duration-150 hover:border-blue-500/50"
             >
               <div>
                 <div className="flex items-center justify-between gap-4">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-slate-800 bg-slate-950/80 text-sky-400">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-zinc-800 bg-black text-sky-400">
                     {CATEGORY_ICONS[category.id]}
                   </div>
                   <span className="font-mono text-xs text-slate-500 tabular-nums">
@@ -56,7 +56,7 @@ export default function Skills() {
                 </p>
               </div>
 
-              <ul className="mt-6 space-y-2.5 border-t border-slate-800/80 pt-5">
+              <ul className="mt-6 space-y-2.5 border-t border-zinc-800/80 pt-5">
                 {category.skills.map((skill) => (
                   <li
                     key={skill}
