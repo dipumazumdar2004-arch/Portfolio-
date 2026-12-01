@@ -1,9 +1,21 @@
 import { useState } from 'react';
-import { ArrowRight, ExternalLink, User } from 'lucide-react';
+import { ArrowRight, Download, ExternalLink, User } from 'lucide-react';
 import { AXIOSCRIPT_DATA, PERSONAL_PROFILE } from '../data/portfolioData';
+import { downloadPortfolioPdf } from '../utils/exportPortfolioPdf';
 
 export default function Hero() {
   const [imgError, setImgError] = useState(false);
+  const [isExporting, setIsExporting] = useState(false);
+
+  const handleDownloadPdf = async () => {
+    if (isExporting) return;
+    setIsExporting(true);
+    try {
+      await downloadPortfolioPdf();
+    } finally {
+      setIsExporting(false);
+    }
+  };
 
   return (
     <section
@@ -67,6 +79,16 @@ export default function Hero() {
                 <span>Visit Axioscript</span>
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
               </a>
+
+              <button
+                type="button"
+                onClick={handleDownloadPdf}
+                disabled={isExporting}
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-zinc-800 bg-[#0A0A0E] px-5 py-3 text-sm font-medium text-sky-300 transition-colors duration-150 hover:border-blue-500/60 hover:text-white disabled:opacity-60 whitespace-nowrap shrink-0"
+              >
+                <Download className="h-4 w-4" aria-hidden="true" />
+                <span>{isExporting ? 'Preparing PDF...' : 'Download PDF'}</span>
+              </button>
             </div>
           </div>
 

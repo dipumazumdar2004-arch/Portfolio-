@@ -1,7 +1,20 @@
+import { useState } from 'react';
 import { AXIOSCRIPT_DATA, CONTACT_INFO, PERSONAL_PROFILE } from '../data/portfolioData';
+import { downloadPortfolioPdf } from '../utils/exportPortfolioPdf';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
+  const [isExporting, setIsExporting] = useState(false);
+
+  const handleDownloadPdf = async () => {
+    if (isExporting) return;
+    setIsExporting(true);
+    try {
+      await downloadPortfolioPdf();
+    } finally {
+      setIsExporting(false);
+    }
+  };
 
   return (
     <footer className="border-t border-zinc-800/80 bg-black py-12">
@@ -101,6 +114,16 @@ export default function Footer() {
                   >
                     {CONTACT_INFO.phone}
                   </a>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={handleDownloadPdf}
+                    disabled={isExporting}
+                    className="text-left text-sky-400 transition-colors hover:text-sky-300 disabled:opacity-60"
+                  >
+                    {isExporting ? 'Preparing PDF...' : 'Download Portfolio PDF'}
+                  </button>
                 </li>
               </ul>
             </div>
